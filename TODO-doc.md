@@ -1,5 +1,3 @@
-# TODO doc
-
 *Cette page permet de noter les petits détails à corriger dans [la documentation de Zest Writer](http://zest-writer.readthedocs.io/fr/master/index.html) (URLs à corriger, faute de frappe, etc), dans le but de faire ces différentes modification en un seul commit (ou plusieurs commit et une seule PR).*
 
 - renommer la page *Documentation* en *Documenter* (plus clair) ;
